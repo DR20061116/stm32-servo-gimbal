@@ -1,4 +1,4 @@
-# STM32 二自由度舵机云台（蓝牙无线控制）
+# 🦾 STM32 二自由度舵机云台（蓝牙无线控制）
 
 **STM32 2-DOF Servo Gimbal with Bluetooth Remote Control**
 
