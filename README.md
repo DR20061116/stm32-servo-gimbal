@@ -1,5 +1,7 @@
 # STM32 二自由度舵机云台（蓝牙无线控制）
 
+**STM32 2-DOF Servo Gimbal with Bluetooth Remote Control**
+
 ![MCU](https://img.shields.io/badge/MCU-STM32F103C8T6-blue)
 ![Servo](https://img.shields.io/badge/Servo-2--DOF%20Pan--Tilt-green)
 ![Link](https://img.shields.io/badge/Wireless-HC--05%20Bluetooth-orange)
